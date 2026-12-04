@@ -107,7 +107,7 @@ function Add-Entry($name, $path) {
 }
 Add-Entry "plugin.json" "chatgpt-plugin/plugin.json"
 Add-Entry "mcp.json" "chatgpt-plugin/mcp.json"
-Get-ChildItem assets -File | ForEach-Object { Add-Entry "assets/$($_.Name)" $_.FullName }
+Get-ChildItem claude/assets -File | ForEach-Object { Add-Entry "assets/$($_.Name)" $_.FullName }
 Add-Entry "skills/get-started/SKILL.md" "skills/get-started/SKILL.md"
 $zip.Dispose()
 ```

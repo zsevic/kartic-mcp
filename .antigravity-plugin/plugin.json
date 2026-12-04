@@ -2,9 +2,9 @@
   "$schema": "https://antigravity.google/schemas/v1/plugin.json",
   "name": "kartic",
   "displayName": "Kartic",
-  "version": "0.1.2",
+  "version": "0.1.3",
   "description": "Digital loyalty stamp cards in Apple and Google Wallet for local venues. Ask how stamp cards work, connect your Kartic account, check stats, and send Wallet reminders in chat.",
-  "logo": "assets/logo-256.png",
+  "logo": "claude/assets/logo-256.png",
   "suggestedPrompts": [
     "How do digital loyalty stamp cards work with Kartic?",
     "Which businesses is Kartic for?",
