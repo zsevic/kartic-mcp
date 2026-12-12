@@ -40,7 +40,7 @@ Initial Kartic ChatGPT app (v0.1.0): remote MCP with public discovery tools and 
 **3. Get started (no checkout)**  
 - Prompt: `How do I get started with Kartic?`  
 - Expected tools: `get_started`  
-- Expected result: Informational links to kartic.app / privacy / support; must not open Polar checkout.
+- Expected result: Informational links to kartic.app / privacy / support; must not open checkout.
 
 **4. List cards (signed in)**  
 - Prompt: `List my stamp cards`  
