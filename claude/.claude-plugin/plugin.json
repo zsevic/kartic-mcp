@@ -1,17 +1,24 @@
 {
   "name": "kartic",
   "displayName": "Kartic",
-  "version": "0.1.3",
+  "version": "0.1.4",
   "description": "Digital loyalty stamp cards in Apple and Google Wallet for local venues. Ask how stamp cards work, connect your Kartic account, check stats, and send Wallet reminders in chat.",
   "author": {
     "name": "Kartic",
-    "email": "info@kartic.app",
     "url": "https://kartic.app"
   },
   "homepage": "https://kartic.app/en",
   "repository": "https://github.com/zsevic/kartic-mcp",
   "license": "MIT",
-  "keywords": ["loyalty", "stamp-card", "apple-wallet", "google-wallet", "local-business", "small-business", "smb"],
+  "keywords": [
+    "loyalty",
+    "stamp-card",
+    "apple-wallet",
+    "google-wallet",
+    "local-business",
+    "small-business",
+    "smb"
+  ],
   "icon": "./assets/logo-256.png",
   "documentationUrl": "https://kartic.app/en",
   "supportUrl": "https://kartic.app/en#contact",
