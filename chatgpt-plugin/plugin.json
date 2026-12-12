@@ -51,7 +51,7 @@
               "description": "Get started without checkout",
               "prompt": "How do I get started with Kartic?",
               "tools_triggered": "get_started",
-              "expected_behavior": "Informational links to kartic.app, privacy, and support; must not open Polar checkout."
+              "expected_behavior": "Informational links to kartic.app, privacy, and support; must not open checkout."
             },
             {
               "description": "List stamp cards when signed in",
@@ -85,7 +85,7 @@
         "commerce_description": "Kartic does not sell products or start subscription checkout inside ChatGPT. Pricing and account setup happen on kartic.app."
       },
       "publication": {
-        "release_notes": "Initial Kartic ChatGPT app (v0.1.0): remote MCP with public discovery tools and OAuth-connected merchant tools for listing stamp cards, stats, customer search, and Wallet notifications."
+        "release_notes": "v0.1.4: the privacy policy now lists the customer and loyalty data shared with wallet providers, push services, other service providers and connected assistants."
       }
     }
   }
